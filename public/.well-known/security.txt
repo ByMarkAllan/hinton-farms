@@ -1,0 +1,3 @@
+Contact: mailto:hello@hintfarms.com
+Expires: 2027-12-03T00:00:00Z
+Preferred-Languages: en
