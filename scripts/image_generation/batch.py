@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import sys
 import time
+from threading import Event
 
 HERE = Path(__file__).resolve().parent
 COST = {"1K": 0.067, "2K": 0.101, "4K": 0.151}
@@ -81,6 +82,8 @@ def drive_client():
             credentials.refresh(Request())
             token.write_text(credentials.to_json(), encoding="utf-8")
             token.chmod(0o600)
+    if credentials is not None and (secret or account_file):
+        credentials.refresh(Request())
     if not credentials or not credentials.valid:
         client = HERE / "oauth-client.json"
         if not client.exists():
@@ -171,19 +174,31 @@ def save_webp(raw, path, row):
     return original
 
 
+def permanent_quota(exc):
+    message = str(exc).lower()
+    return bool(re.search(r"limit:\s*0\b", message)) or (
+        ("quota" in message or "429" in message) and
+        any(x in message for x in ("billing disabled", "billing not enabled",
+                                   "daily quota", "per day", "insufficient quota")))
+
+
 def transient(exc):
+    if permanent_quota(exc):
+        return False
     status = getattr(exc, "code", None) or getattr(exc, "status_code", None)
     return str(status) in {"408", "429", "500", "502", "503", "504"}
 
 
-def generate_one(row, variant, source, args):
+def generate_one(row, variant, source, args, stop=None):
     target = output_file(row, variant, args.output_dir)
     key = signature(row, variant, args.model, args.image_size)
     if finished(target, key):
         return {"status": "skipped", "path": str(target), "id": row["id"]}
-    reference = reference_bytes(source)
     for attempt in range(args.retries):
+        if stop is not None and stop.is_set():
+            return {"status": "failed", "id": row["id"], "error": "Stopped after project quota failure"}
         try:
+            reference = reference_bytes(source)
             raw = gemini_edit(row, reference, variant, args.model, args.image_size)
             native_size = save_webp(raw, target, row)
             metadata = {
@@ -198,6 +213,8 @@ def generate_one(row, variant, source, args):
                 json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
             return {"status": "generated", "path": str(target), "id": row["id"]}
         except Exception as exc:
+            if permanent_quota(exc) and stop is not None:
+                stop.set()
             if attempt + 1 == args.retries or not transient(exc):
                 return {"status": "failed", "id": row["id"],
                         "error": str(exc)[:450]}
@@ -275,13 +292,16 @@ def main(argv=None):
             raise ValueError("GEMINI_API_KEY is missing from the running environment")
         if args.upload_to_drive and not args.output_folder_id:
             raise ValueError("Drive upload requires --output-folder-id")
+        if args.upload_to_drive and args.output_folder_id == json.loads(args.manifest.read_text())["source_folder_id"]:
+            raise ValueError("Output folder must differ from original source folder")
         drive = None if args.source_dir else drive_client()
         sources = {row["id"]: source_file(row, args.source_dir, args.cache_dir, drive)
                    for row in rows}
         tasks = [(row, i) for row in rows for i in range(1, args.variants + 1)]
         results = []
+        stop = Event()
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
-            future_map = [pool.submit(generate_one, row, i, sources[row["id"]], args)
+            future_map = [pool.submit(generate_one, row, i, sources[row["id"]], args, stop)
                           for row, i in tasks]
             for future in as_completed(future_map):
                 result = future.result()
