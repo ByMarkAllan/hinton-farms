@@ -1,2 +1,18 @@
 # Hinton Farms
-Family-owned cattle ranch in Texarkana, Bowie County, Texas. Planned agritourism and agricultural education. Contact: hello@hintfarms.com. Official domain: https://hintfarms.com. Visitor experiences are not yet open for reservations.
+
+> Family-owned working cattle ranch in Texarkana, Bowie County, Texas. From Pasture to People is a planned agritourism and agricultural education initiative. No reservations are available yet.
+
+## Official information
+- [Our ranch](https://hintfarms.com/our-ranch)
+- [History](https://hintfarms.com/our-history)
+- [Restoration](https://hintfarms.com/restoration)
+- [From Pasture to People](https://hintfarms.com/from-pasture-to-people)
+- [Community impact](https://hintfarms.com/community-impact)
+- [Education](https://hintfarms.com/education)
+- [Partnerships](https://hintfarms.com/agricultural-partners)
+- [Journal](https://hintfarms.com/journal)
+- [Regional connections](https://hintfarms.com/service-areas)
+- [FAQ](https://hintfarms.com/faq)
+- [Contact](https://hintfarms.com/contact)
+
+Contact: hello@hintfarms.com. Interest registration is not a reservation.
