@@ -8,5 +8,5 @@ export default function InquiryForm({category='general'}:{category?:string}){
  <label>Message<textarea className="block w-full border rounded p-3" name="message" required maxLength={4000}/></label>
  <div hidden><label>Website<input name="website" tabIndex={-1} autoComplete="off"/></label></div>
  <p>Submitting an inquiry does not create a reservation.</p>
- {error&&<p role="alert">{error}</p>}<button disabled={busy} className="bg-[#344936] text-white rounded p-4" type="submit">{busy?'Sending…':'Send inquiry'}</button></form>
+ {error&&<p role="alert">{error}</p>}<button disabled={busy} className="brand-action rounded p-4" type="submit">{busy?'Sending…':'Send inquiry'}</button></form>
 }
