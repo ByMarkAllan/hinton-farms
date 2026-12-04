@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "source_folder_id": "1dCtDqR2-6VLbUmo33UeT0IEYs1memOIe",
+  "prompt_document_id": "1Hi3HfjNbwq5ftE_hdyRibJzbxv7feSw8tK82GhcEcVo",
+  "entries": [
+    {
+      "id": "01",
+      "source_name": "IMG_5562_Original.PNG",
+      "drive_file_id": "1OzErneLR0HF01szSf6cV4Gcs99vI_83u",
+      "category": "Ranch landscape",
+      "width": 2400,
+      "height": 1350,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Turn the tree-framed pasture and distant fence line into a quiet dawn panorama. Reconstruct the underlying scene rather than copying the screenshot's black bars or interface marks. Keep the broad oak canopy as a natural overhead frame, the thin mist behind the fence, and a believable East Texas treeline. Put the strongest sunlit clearing toward the right third and keep the center-left calm enough for a homepage headline. Composition: landscape 16:9, headline-safe negative space, original topography and skyline preserved. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 2400 × 1350."
+    },
+    {
+      "id": "02",
+      "source_name": "IMG_1465_Original.JPG",
+      "drive_file_id": "19hR92gzitqavhwJmDqWTE5ZVAzsp0OwR",
+      "category": "Historic farmhouse",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Make an intimate architectural detail of the existing weathered timber door, its uneven grain, old paint, battered hardware, and adjacent aged boards. Preserve the rustic construction and imperfections; use low-angle side light from an actual window or doorway, soft shadow falloff, and a restrained crop. This is a restoration-detail photograph, not evidence of a completed guest room; do not fabricate a furnished interior. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "03",
+      "source_name": "IMG_1412_Original.JPG",
+      "drive_file_id": "1v78BWzAbYN__U_2LEw1uM9cylyGCY38h",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Focus on the small rust-colored calf looking toward the camera from behind the existing rusty gate. Let the gate form a strong diagonal in the foreground, with worn paint and warm rust patina. Maintain the calf's natural proportions, ear tags if visible, real pasture and fence geometry; use shallow but credible depth of field with afternoon sunlight grazing the muzzle. Include no extra cattle unless present in the source. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "04",
+      "source_name": "IMG_5353_Original.JPG",
+      "drive_file_id": "1N40n2-0w1BJEle2YO2ixMv7zIJJh9lNx",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Photograph the standing brown calf in the open green pasture with the mature cattle, distant barn, and treeline in their original positions. Position the calf slightly off center at its natural height; bring subtle attention to its textured coat and alert ears. Preserve gray clouds as soft overhead light, control green saturation, retain uneven grass and hoof-worn dirt, and create a candid ranch documentary image. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "05",
+      "source_name": "IMG_1084_Original.JPG",
+      "drive_file_id": "11wlcK7AXL8pgAgJlvSK41G10cbwhPNdt",
+      "category": "Ranch activities",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Create a close documentary still life from the original animal-feed bag and neighboring supplies. Keep the actual paper sack, creases, printed branding, feed dust, and worn utility textures authentic rather than replacing them with invented vintage packaging. Use soft barn-door daylight, warm wood and coarse concrete around the composition, and subtle falloff at the edges. Let this convey behind-the-scenes animal care, not an advertisement for a newly invented product. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "06",
+      "source_name": "IMG_6216_Original.HEIC",
+      "drive_file_id": "1wRf_Nb2S5lgra-Us2duKIyhUJKGr9Afp",
+      "category": "Land stewardship",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Emphasize the real sun filtering through the tall tree canopy along a grassy, shaded ranch path. Preserve the existing trunk placement, understory, shadows, fence line, and topography. Calm the overly bright highlights and deepen woodland greens into muted olive and charcoal. Use the natural sunburst as a small atmospheric accent and keep the image grounded in cared-for East Texas land rather than a manicured resort. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "07",
+      "source_name": "IMG_9918_Original.HEIC",
+      "drive_file_id": "1T_It-Tqsi70Js2lgEQjd6I3j8DKoisFF",
+      "category": "Ranch landscape",
+      "width": 2400,
+      "height": 1350,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Build a broad overcast pasture photograph from the original scene: scattered cattle grazing across gently uneven green land, low cloud layers, treeline and small red structures in the far distance. Favor a low horizon and spacious sky, with cattle as honest scale markers rather than a tightly arranged herd. Add slight warm separation in the cloud breaks, retain damp grass texture, and keep headline-safe negative space in the upper-left. Composition: landscape 16:9, headline-safe negative space, original topography and skyline preserved. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 2400 × 1350."
+    },
+    {
+      "id": "08",
+      "source_name": "IMG_2051.PNG",
+      "drive_file_id": "14qBbjc8BnDmOh4vqSSbL35QMFyf6QI5o",
+      "category": "Ranch landscape",
+      "width": 2400,
+      "height": 1350,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Use the photographed setting sun above tall grasses as the sole landscape reference. Rebuild a clean horizontal panorama without any screenshot borders or interface overlays: translucent seedheads in the foreground, low treeline, broken gray-blue clouds, and a small warm sun near the horizon. Maintain the delicacy of the real evening light, avoid burning the sky into orange, and reserve generous clear sky for website copy. Composition: landscape 16:9, headline-safe negative space, original topography and skyline preserved. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 2400 × 1350."
+    },
+    {
+      "id": "09",
+      "source_name": "IMG_5349_Original.JPG",
+      "drive_file_id": "1Jr_ixOVGTE73dgwAlyFRxrOlMnQ8zArm",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Feature the young dark brindle-brown calf standing alone in the grassy field, keeping its characteristic coat striping, ear shape, legs, and treeline true to the source. Shoot as though at calf-eye height with a 50 mm documentary lens and diffuse overcast illumination. Let the background recede gently but keep the ranch identifiable; maintain naturally uneven pasture and a quiet, unposed expression. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "10",
+      "source_name": "IMG_6217_Original.HEIC",
+      "drive_file_id": "1bi3O73xcuA8sqGH0A-Zm7TcvOb7kJh5K",
+      "category": "Ranch landscape",
+      "width": 2400,
+      "height": 1350,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Develop a wide, alternative composition of the same tree-lined sunlit lane. Position the dark oak trunk to anchor the left edge, sunlight flickering through leaves near the center, and an open pasture extending to the right. Preserve real foliage structure and fence placement, use long afternoon shadows and dusty-green grass, and allow the clearing to lead the eye into the page without introducing a building or road absent from the source. Composition: landscape 16:9, headline-safe negative space, original topography and skyline preserved. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 2400 × 1350."
+    },
+    {
+      "id": "11",
+      "source_name": "IMG_0400-EFFECTS_Original.JPG",
+      "drive_file_id": "1jVkbrAFh0052FgVFj7C1jPUEF9xJVnKp",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Keep the two dark cattle in their fenced grassy enclosure at late afternoon, with the larger cow as the dominant subject and the second animal clearly visible at a different depth. Use gentle rim lighting around their ears and backs, deep but detailed shadow-side coats, and a subdued warm horizon. Preserve the original post spacing and real grazing ground. Avoid stylized silhouettes that erase the cattle's features. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "12",
+      "source_name": "IMG_4577_Original.JPG",
+      "drive_file_id": "18gIPvl1TBvrt2X1pI0P0-xVVxVv3WSuP",
+      "category": "Ranch activities",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Show the light-colored cattle eating from the existing long feed trough in a candid working-ranch moment. Preserve the actual number and arrangement of visible animals, their ear tags, feed texture and metal trough. Use a low three-quarter angle where possible, gentle morning side light, subdued colors, and detailed muzzles. Keep the environment functional and slightly muddy, not polished or theme-park clean. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "13",
+      "source_name": "IMG_5350_Original.JPG",
+      "drive_file_id": "1I_QwhucaFwjsLcTQ0SRNuQ3_1HKuCyeU",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Center the pale gray calf standing alert in the pasture, preserving its face, coat tone and legs, with the second calf and dark cattle remaining as true background context. Use soft sky light, a shallow natural depth of field, and an earthy muted palette. Retain uneven ground and treeline, avoid posed expressions, and frame as an intimate photograph from a rancher's eye level. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "14",
+      "source_name": "IMG_4578_Original.JPG",
+      "drive_file_id": "1CijG5NobKz2ADvhYgjC1M-bbqkVPhp7i",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Recreate the dense group of black, cream and tan cattle feeding side by side, seen from the original shoulder-height viewpoint. Keep each animal's distinct body, ear-tag color, and feeding position plausible. Enhance the overlapping rhythm of backs, ears and muzzles while preserving the real trough and pale winter light. Avoid adding or merging heads, duplicate limbs, or an artificial overhead ranch tableau. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "15",
+      "source_name": "IMG_2052.PNG",
+      "drive_file_id": "1XIuhcAvD16dYvj4mcQ5Y7aGkl5gTRcV2",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Reconstruct the photographed resting pale-gray calf at close range without the tall screenshot framing. Let its gentle face, ear and muzzle become the focal point while the pasture becomes softly textured background. Keep the pose and coat markings true, illuminate with soft late-day side light, and preserve the intimacy of a spontaneous phone photograph while improving clarity and tone. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "16",
+      "source_name": "IMG_5136_Original.HEIC",
+      "drive_file_id": "16Pe5IGphgTIiQMu_JHFYoh4MNzEeSDHl",
+      "category": "Historic farmhouse",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Make a faithful editorial exterior of Hinton Farms' red, century-old two-story farmhouse. Preserve the exact roofline, dormer shape, broad porch, door and window placements, red siding, and the large bare tree immediately adjacent to the house. Use soft late-afternoon light and low contrast with weathered texture. Remove only temporary visual distractions, not architectural history. This is an exterior restoration story, not a fictional newly rebuilt property. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "17",
+      "source_name": "IMG_7464_Original.HEIC",
+      "drive_file_id": "19mMrOipNV9WLPMf14Py4WL6DI2eLGP6O",
+      "category": "Ranch activities",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Preserve the person in the hat working on the actual metal gate or livestock enclosure, with the tractor, hay bales and open field staying in believable positions. Capture the practical mechanics of ranch maintenance: hands holding steel, work boots on gravel, natural sun and purposeful movement. Favor a candid wide documentary frame with the worker on a third, not a choreographed cowboy poster. Do not change identifying facial features. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "18",
+      "source_name": "IMG_2049.PNG",
+      "drive_file_id": "1bE_W0aP_Cbn0Tw2rAobFaY44DZ4Rtvgx",
+      "category": "Ranch landscape",
+      "width": 2400,
+      "height": 1350,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Transform the phone-captured dusk over grassland into an unobstructed landscape photograph, removing only the screen chrome and side bars. Keep the distinctive thin bands of coral cloud, blue-gray evening sky, flat pasture silhouette and distant dark treeline. Preserve a faint twilight gradient and the quiet empty space above the horizon. Do not paste in mountains, cacti, or a western desert. Composition: landscape 16:9, headline-safe negative space, original topography and skyline preserved. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 2400 × 1350."
+    },
+    {
+      "id": "19",
+      "source_name": "IMG_5351_Original.JPG",
+      "drive_file_id": "1BKxS0xcd6EyaPIvDR9Y0isITqR54MPtX",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Make a close, lively but natural portrait of the chocolate-brown calf standing head-on against an overcast pasture. Preserve the calf's actual forehead, ears, coat color, proportions, and the dark cattle behind it. Show clumps of grass and worn earth at its feet. Use a 50 mm perspective, soft muted light, and a little space around the calf rather than an artificially perfect symmetric portrait. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "20",
+      "source_name": "IMG_2050.PNG",
+      "drive_file_id": "1z6WwGUh5DzW_nnKlX3JQaHGTp4gvIzcg",
+      "category": "Ranch landscape",
+      "width": 2400,
+      "height": 1350,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Create a second, quieter wide crop of the sunset field from this alternate mobile-frame image. Keep the pale salmon cloud streaks, cooler sky, dark woodland horizon, and subdued dried grasses. Remove screenshot borders, retain a low horizon, keep the right side uncluttered for interface elements, and grade as restrained cinematic analog film, not a digitally painted sunset. Composition: landscape 16:9, headline-safe negative space, original topography and skyline preserved. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 2400 × 1350."
+    },
+    {
+      "id": "21",
+      "source_name": "IMG_3648_Original.JPG",
+      "drive_file_id": "1Nt_QEvrS-M7XE6l3IR78oRNxQYV_fTRv",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Feature the close-packed black cattle eating hay, with the nearest animal's broad muzzle, textured winter coat and hay-covered shoulders in sharp focus. Preserve the real feed setting and natural overlap of the group. Use warm sidelight on hay strands against deep shadowed coats for a rich documentary image. Do not add horns or substitute breeds, and avoid unnatural multiplication of cattle heads. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "22",
+      "source_name": "IMG_4161_Original.HEIC",
+      "drive_file_id": "1eBy-RlRWyOJsbg7t87kWQTGjZ-lcS9Jw",
+      "category": "Ranch activities",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Render the existing welding scene as an atmospheric ranch-maintenance documentary image. Keep the worker's protective welding helmet, gloves, work clothes, metal assembly, and genuine welding position. Expose the small blue-white arc properly with realistic sparks and a warm muted pasture beyond. Focus on handwork and restoration, with safe protective gear intact; avoid glamourized pyrotechnics or invented machinery. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "23",
+      "source_name": "IMG_0942_Original.JPG",
+      "drive_file_id": "1_GWPkVKIBRt2B24loaeoiCq0BeNsdgjL",
+      "category": "Family portrait",
+      "width": 1200,
+      "height": 1600,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Treat this as an authentic individual rancher-with-calf portrait for the About page, not as a fabricated family group. Preserve the actual person's identity, face, cap, sunglasses and clothing, and the light-colored calf nestled alongside them. Reduce harsh phone-camera perspective only gently; maintain the red barn or trailer background as real context. Use an intimate vertical documentary crop and natural overcast light. Do not invent relatives or alter the person's facial identity. Composition: vertical 3:4, face and hands fully visible, no face synthesis or unapproved family members. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1200 × 1600."
+    },
+    {
+      "id": "24",
+      "source_name": "IMG_4907_Original.JPG",
+      "drive_file_id": "18iQGwTPjfnjH03guZgNKkwdb_Wl7hkZ-",
+      "category": "Historic farmhouse",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Preserve the extremely dark twilight ranch scene with the low, warm-lit building and silhouetted tree canopy against the night sky. Reveal just enough detail in the yard, trunks and building structure to convey a real place after sundown. Avoid synthetic stars, fake warm window patterns, or brightening night into day. Use a quiet cinematic long-exposure feeling without turning the farmhouse into a luxury hotel. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "25",
+      "source_name": "IMG_4581_Original.JPG",
+      "drive_file_id": "1jWrpwH4BKZk8ZY_QY4qJN6hU71q4l_M_",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Preserve the candid frontal view of multiple tagged cattle at the feed bunk, with the near gray-brown animal and its face as a natural anchor. Keep existing feeding behavior, the trough's worn metal, and the loosely arranged herd behind it. Introduce gentle warmth in sunlight without bleaching coats or hay. Composition should feel busy and genuine, using layered depth rather than a staged lineup. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "26",
+      "source_name": "IMG_4587_Original.JPG",
+      "drive_file_id": "1aUGj966DUR8OZNJkzJGOmapyqKiFG05Q",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Create an intimate close-up of the light gray calf or young cow looking toward camera, preserving its distinctive ear tag marked 15, fuzzy forelock, light coat and pink-gray muzzle. The feed bunk and other cattle remain blurred but identifiable behind it. Use soft grazing light and slight film grain to make the portrait warm and tactile. Do not change the ear-tag number or invent facial markings. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "27",
+      "source_name": "IMG_2788_Original.JPG",
+      "drive_file_id": "1Woxj_7qhlzFFBnmxQJpQDRi55ihFeZ4i",
+      "category": "Land stewardship",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Show the native-looking tall tree, irregular understory, coarse meadow grasses and layered edge of the ranch property. Retain the original vertical growth and gently gray sky while building a horizontal environmental composition with realistic scene extension, not stretching. Emphasize the coexistence of managed pasture and wooded habitat. Keep fallen leaves, brush and uneven vegetation to avoid creating a landscaped park. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "28",
+      "source_name": "IMG_0950_Original.JPG",
+      "drive_file_id": "1-EdMRncRUjRwn3Drqbdc7lfXFwmbTrJS",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Preserve the quiet wide pasture scene featuring a black cow grazing and the smaller animal nearby beneath a textured overcast sky. Frame with a low eye line and honest distance, allowing pasture texture to occupy much of the foreground. Maintain the cattle's spacing and natural body positions, the actual treeline, and the soft gray atmosphere. Use subtle cinematic contrast, not exaggerated storm clouds. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "29",
+      "source_name": "IMG_9724_Original.HEIC",
+      "drive_file_id": "1FxSsOYjh1AQmfKTnXlfn3awvgsTxPQdm",
+      "category": "Land stewardship",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Produce a wide landscape stewardship image from the real open pasture and solitary standing tree, preserving the true field contours, distant treeline, sparse structures and midday sun. Show working acreage as it is: subtle changes in grass height, occasional shade and honest utility. Soften harsh highlights and overly saturated blue into a warm neutral palette without transforming pasture into a perfectly manicured lawn. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "30",
+      "source_name": "IMG_7459_Original.HEIC",
+      "drive_file_id": "1Dku8_M27EqcDAfNkIc0Kssy_Q8He3wLI",
+      "category": "Ranch landscape",
+      "width": 2400,
+      "height": 1350,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Use the early-morning scene beneath the overhanging oak branches as the foundation: a thin ribbon of fog across pasture, fence line and red outbuilding near the right edge. Deepen foreground branch silhouettes but retain soft reflected sunrise on haze. Keep the horizon horizontal and open, with centered negative space for the homepage headline and a calm sense of the working ranch awakening. Composition: landscape 16:9, headline-safe negative space, original topography and skyline preserved. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 2400 × 1350."
+    },
+    {
+      "id": "31",
+      "source_name": "IMG_6016_Original.HEIC",
+      "drive_file_id": "1umr-ssr-5REFRq3vvoIV5I3x4Bysfcrw",
+      "category": "Historic farmhouse",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Faithfully photograph the front of the old red farmhouse, preserving its two-story proportions, front porch supports, central doors, dormer, roof pitches, window placement and large surrounding oaks. Use a slightly lower camera viewpoint, warm late-day sidelight and softened dull-green lawn. Retain signs of age and renovation in progress rather than adding an imaginary completed suite or redesigning the exterior. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "32",
+      "source_name": "IMG_2648_Original.JPG",
+      "drive_file_id": "1_vKp_0xAixhsvvMzrXR6Nntw0XQpluvG",
+      "category": "Ranch landscape",
+      "width": 2400,
+      "height": 1350,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Create a wide nocturnal ranch landscape inspired by the original pink-purple glow above silhouetted treetops. Preserve the authentic black horizon and subtle distant light; expand only the lateral sky and tree line needed for the wide crop. Keep the color as a plausible observed atmospheric event, restrained and slightly grainy, rather than a fantasy aurora. No extra cabins, mountains or stylized stars. Composition: landscape 16:9, headline-safe negative space, original topography and skyline preserved. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 2400 × 1350."
+    },
+    {
+      "id": "33",
+      "source_name": "IMG_0952_Original.JPG",
+      "drive_file_id": "1SSY2DPsIQdXerzrH9NUgsarxlYgl_uF4",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Place the black cow with a clearly defined white face in its broad green field under layered gray clouds, preserving its distinct coat pattern, stance, ear shape and treeline. Frame with the cow slightly off-center and enough pasture around it to establish the ranch setting. Use subdued diffuse light, detailed dark fur, true greens and fine film grain. Avoid generic stock-photo smiles or adding animals. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "34",
+      "source_name": "IMG_2648_Original.JPG — alternate Drive file",
+      "drive_file_id": "1ALOJNN7UqnOxkaeHzXB2IBhNQsFkDfIv",
+      "category": "Ranch landscape",
+      "width": 2400,
+      "height": 1350,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Treat this second Drive copy of IMG_2648 as a separate dusk-sky variant. Preserve the photograph's natural purple and magenta glow over a thin black tree silhouette. Make a quieter composition with more dark land in the lower fifth and a restrained violet gradient above, maintaining realistic noise and night exposure. Do not introduce astronomical phenomena or illuminate the ground artificially. Composition: landscape 16:9, headline-safe negative space, original topography and skyline preserved. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 2400 × 1350."
+    },
+    {
+      "id": "35",
+      "source_name": "IMG_5840_Original.HEIC",
+      "drive_file_id": "1DE5H6HAZAzcllca9PFNzMdqdnWdALVX2",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Capture the scattered herd across the fenced green pasture under the unusually dramatic evening cloud deck. Preserve the real individual cattle positions, mixed coat colors, tree line and fence. Enhance soft sunset color where it exists in the clouds but keep the animals visible as grazing livestock rather than heroic silhouettes. Balanced foreground detail, natural storm-light contrast and wide documentary framing. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "36",
+      "source_name": "Hay Bales March 2 2024 (28)_Original.JPG",
+      "drive_file_id": "1LoTJcsvnHBVEkq4z9F1UMgfXTAAx6PDw",
+      "category": "Land stewardship",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Show the existing weathered ranch utility fixture in the hay field with round bales across the distant pasture. Keep the real metal box/post structure, its age and context, but prioritize the generous hay land and sunlight. Preserve the modest working-ranch infrastructure and open field boundaries. Use warm late-winter sunlight and realistic shadows, avoiding bright neon-green grasses or fictitious farm equipment. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "37",
+      "source_name": "IMG_3614_Original.HEIC",
+      "drive_file_id": "1U-dKgOvWM7JgBwQMIWM5j4B8lBxXxcem",
+      "category": "Historic farmhouse",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Create an evocative documentary exterior of the red historic farmhouse beneath thick, slate-colored storm clouds. Retain the building's true architectural shape, porch, second-story windows, chimney, and the mature trees framing it. Let the weather communicate resilience without adding lightning or destruction. Deepen greens and bring a subtle warmth to red siding while keeping the sky photographic. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "38",
+      "source_name": "Hay Bales March 2 2024 (25)_Original.JPG",
+      "drive_file_id": "1wP-VXbfRRprTHzdIaGH1nbKL94C6KB2c",
+      "category": "Ranch activities",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Preserve the real rancher directing hay-loading work while a blue tractor handles a round bale beside the trailer. Keep the person's posture and clothing, accurate bale scale, loader orientation, equipment colors, and surrounding pasture. Render as candid daylight farm labor with real dust and worn surfaces, slightly lower camera angle and muted colors. Do not add invented machinery or romanticized Western costume. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "39",
+      "source_name": "Hay Bales March 2 2024 (15)_Original.JPG",
+      "drive_file_id": "1k3dHKawA0c7_vCe-AZC45PDxdIzvqm67",
+      "category": "Ranch activities",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Make an editorial agricultural-equipment photograph of the circular hay-rake tines against the real broad sky. Preserve the distinctive radial metal geometry, rusty orange metal, curved spring fingers and open field background. Use late-day raking light, realistic metal texture and shallow perspective compression. Leave room to the side for section copy; no decorative machinery, impossible spokes or stylized steampunk effects. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "40",
+      "source_name": "Hay Bales March 2 2024 (1)_Original.JPG",
+      "drive_file_id": "1oKiq7hiEruJvsCgurWHl1hfWdjbtAAbz",
+      "category": "Land stewardship",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Transform the actual harvested hay field and distant dark treeline into a restrained sustainable-land-use photograph. Preserve the real land profile, blue sky, wispy clouds and warm golden grasses. Let the hay stubble and field texture tell the story of seasonal forage production. Use low-angle natural light and documentary color, avoiding invented irrigation systems, wildflowers or artificial lushness. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "41",
+      "source_name": "IMG_5344_Original.JPG",
+      "drive_file_id": "1207P_hfwYi0isvB_3NdEk2TSQPNnnhLA",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Keep the young light-brown calf framed by the fence, undergrowth and shade of the real woodland edge. Preserve its face, coat, visible ear tag and delicate legs, and use the branches as honest natural framing. Lift shadow detail carefully, retain dappled sun and dark foliage, and communicate a quiet candid moment rather than a contrived animal portrait. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "42",
+      "source_name": "IMG_5356_Original.JPG",
+      "drive_file_id": "10J0M4ZaZ99VwkZXBmDDiSZohVRup_bSV",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Feature the small brown calf walking near a mature black cow in the existing corral or barnyard, with actual rough dirt, metal fencing and aged structure. Keep the source animal positions, coat patterns and ear tags. Use natural sidelight and a slightly low viewpoint, separating foreground calf from background without cleaning away the working-ranch grit. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "43",
+      "source_name": "IMG_3152_Original.HEIC",
+      "drive_file_id": "1fCT9jj1RrcxDa5P20wHq5uJMPOk-2sTs",
+      "category": "Family portrait",
+      "width": 1200,
+      "height": 1600,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Create a portrait-oriented candid About-page image of the real rancher crouching beside and caring for the young calf in a dry pasture. Preserve the person's actual facial features, hat, clothes and gentle hand placement if visible, and the calf's original identity and pose. Use soft amber late-day side light and natural documentary framing. This is an authentic individual/person-and-animal photograph; do not invent additional family members. Composition: vertical 3:4, face and hands fully visible, no face synthesis or unapproved family members. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1200 × 1600."
+    },
+    {
+      "id": "44",
+      "source_name": "IMG_8298_Original.JPG",
+      "drive_file_id": "18IGsa8TYDUogm7s3BcC7pQjB9n6YuSGd",
+      "category": "Ranch landscape",
+      "width": 2400,
+      "height": 1350,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Expand the original slender vertical dawn photo into a believable wide landscape: one broad tree at the horizon, a low orange sun filtering through it, ground mist over pasture and deep foreground shadow. Preserve the tree's silhouette and actual sunrise direction; extend surrounding grassland naturally. Keep the sun small, haze realistic and sky muted rather than an enormous fiery digital sunset. Composition: landscape 16:9, headline-safe negative space, original topography and skyline preserved. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 2400 × 1350."
+    },
+    {
+      "id": "45",
+      "source_name": "IMG_6875_Original.JPG",
+      "drive_file_id": "1116JmCZgwX3ldcyylG4Kk9JubhtJzjWz",
+      "category": "Cattle herd",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Show the real mixed group of light and dark cattle gathered behind a rust-colored livestock gate or pen fence, emphasizing their alert faces and natural crowding. Keep the metal rails straight, animal proportions credible and individual cows distinct. Work with soft overcast light and warm dusty foreground, preserving the practical livestock-handling context rather than inventing open pasture. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    },
+    {
+      "id": "46",
+      "source_name": "IMG_5095_Original.JPG",
+      "drive_file_id": "163SRnm9f8x7ApkQoC6O7QktYFdyd_52u",
+      "category": "Land stewardship",
+      "width": 1800,
+      "height": 1200,
+      "prompt": "Using the linked Hinton Farms source image as the authoritative visual reference, Make a tactile pastoral photograph of the single large round hay bale resting in the cut hay field, its spiral fibers crisply detailed and the distant treeline muted behind it. Use late-afternoon warm sidelight, realistic bale shadows and subdued golden grasses. Keep the actual bale shape and field; avoid multiplying bales or adding an exaggerated red tractor. Composition: landscape 3:2, preserve key subjects with a natural documentary camera perspective. Finish with genuine 35 mm Western ranch editorial photography: fine natural grain, warm restrained highlights, weathered textures, muted greens and umber, slightly lifted blacks and detailed shadows. Keep source-specific buildings, people, animals and fences accurate; no invented Western props, no typography, watermarks or digital art effects. Final pixels: 1800 × 1200."
+    }
+  ]
+}
