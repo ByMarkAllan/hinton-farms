@@ -1,0 +1,27 @@
+export const heroes:Record<string,string>={
+  "": "hinton-farms-pasture",
+  "about": "rancher-portrait",
+  "our-history": "historic-farmhouse",
+  "our-ranch": "hinton-farms-cattle",
+  "restoration": "farm-1R8Nur55UdmYFAm4bp2aV5sgcBbk6UtdP",
+  "stay": "farm-10EhOitqUTk79A6EQSP4KnDkygtJXS4Df",
+  "experiences": "ranch-activities",
+  "education": "farm-11IIiUXFtt--rxhkALDpurFhqSGws69Nd",
+  "sustainability": "land-stewardship",
+  "community-impact": "farm-1v8i2rxVMQn1AozFLN-P5kQWxfeFRyRDm",
+  "agricultural-partners": "farm-1F8s46ZppapksYack3ZjVa3Zj625_Yv7w",
+  "from-pasture-to-people": "farm-1cm70PTFzCgo9mpdxPBYNUndMHULfJU9L",
+  "services": "farm-1aNNfEx79AEklmtICLm8ycmUt2YLSfyvV",
+  "journal": "farm-11nKYq3z7mJuVbPD4sPZcUL5uPtLnfTza",
+  "resources": "farm-1k1bMyWKMA468QgOKzrsdMslQsevKfYuk",
+  "journal/from-pasture-to-people": "farm-1peLf4jTZqin7ZxuZ-y9ovHBJvy1vQVy1",
+  "journal/learning-through-agriculture": "farm-1bZKweN2eKxDeD9RYh7L-dkft31GE3O1L",
+  "journal/restoring-a-working-ranch": "farm-1O0eMpJi4HRsl2a2tQcYMU_Ob1pDi1sUQ",
+  "service-areas": "farm-14c9a5p4WCvaRx-f6J1eS3BZbZ8gqf5Yb",
+  "service-areas/bowie-county": "farm-1TZ79PswQXeYiUHTM_g_mLJ5DMRDJ4gRQ",
+  "service-areas/east-texas": "farm-1guBmZZ2wce63kT-m3uy7UTrOqyns57Xj",
+  "service-areas/greater-texarkana": "farm-1KtDbzh-ughMcf9sJ5-nmoqO3cidi_z4V",
+  "service-areas/northeast-texas": "farm-1Y8Fh_pF6cBESXAbhKrLEoEV7m4fLIN1f",
+  "service-areas/texarkana": "farm-1yJMhFqnppCz97oFXlfOLoPQk-7huYNsg"
+};
+export const sections:Record<string,Record<number,string>>={"":{"1":"farm-1PwnlABALVsRlUowFprfe8vJT-QDTmSe6","2":"farm-1PCg1SaoxHLhssaXWJapVRiUZGuDJ5uuc","3":"farm-1qsy-3lNOWhT8gCJ3NYlmPimYkYge-9xE"},"our-ranch":{"0":"farm-1ZvpYC1tA-eICwxIgv9zvaYnRwzLeRGvK"},"education":{"1":"farm-1IeFYeKWIyJz4ItHQ-Z8cEMd5gzL8F_gO"},"experiences":{"1":"farm-1A_OZk6UbfL1o6PHRLNYWolFXzpez7gJ3"}};
