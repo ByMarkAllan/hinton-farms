@@ -1,0 +1,3 @@
+import Image from 'next/image';import {gallery} from '../lib/gallery';import {existsSync} from 'node:fs';import {join} from 'node:path';
+export function photoFor(key:string){return gallery.find(p=>p.src.split('/').pop()?.split('.')[0]===key&&existsSync(join(process.cwd(),'public',p.src)))}
+export default function HeritagePhoto({name,hero=false}:{name:string;hero?:boolean}){const p=photoFor(name);if(!p)return null;return <figure className={hero?'heritage-hero-photo':'heritage-photo'}><Image src={p.src} alt={hero?'':p.alt} width={p.width} height={p.height} preload={hero} sizes={hero?'100vw':'(min-width: 900px) 45vw, 100vw'}/>{!hero&&<figcaption>{p.caption}</figcaption>}</figure>}
