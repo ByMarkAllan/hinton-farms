@@ -1,0 +1,7 @@
+create table public.website_daily_metrics(day date not null, environment text not null check(environment in ('preview','development','production')), event text not null check(event in ('page_view','email_click','social_click','resource_download','inquiry_start')), path text not null check(length(path)<=120), source text not null check(source in ('direct','search','social','referral')), total integer not null default 1 check(total between 1 and 100000), primary key(day,environment,event,path,source));
+alter table public.website_daily_metrics enable row level security;
+revoke all on public.website_daily_metrics from public,anon,authenticated,service_role;
+grant select,insert,update on public.website_daily_metrics to service_role;
+create function public.record_website_metric(p_environment text,p_event text,p_path text,p_source text) returns void language sql security invoker set search_path='' as $$ insert into public.website_daily_metrics(day,environment,event,path,source) values ((now() at time zone 'UTC')::date,p_environment,p_event,p_path,p_source) on conflict(day,environment,event,path,source) do update set total=least(public.website_daily_metrics.total+1,100000); $$;
+revoke all on function public.record_website_metric(text,text,text,text) from public,anon,authenticated;
+grant execute on function public.record_website_metric(text,text,text,text) to service_role;
