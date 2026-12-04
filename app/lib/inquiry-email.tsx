@@ -1,5 +1,4 @@
-import {Html,Head,Preview,Body,Container,Section,Img,Heading,Text,Link,Hr} from '@react-email/components';
-import {render} from '@react-email/render';
+import {Html,Head,Preview,Body,Container,Section,Img,Heading,Text,Link,Hr,render} from 'react-email';
 type Inquiry={id:string;name:string;email:string;message:string;category:string;environment:string};
 const site='https://hintfarms.com';
 const topics:Record<string,string>={general:'General inquiry',stay:'Farmhouse stay interest',tour:'Ranch experience interest',education:'Agricultural education inquiry',partnership:'Agricultural partnership inquiry'};
