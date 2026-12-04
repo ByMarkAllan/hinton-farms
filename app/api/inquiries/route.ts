@@ -1,3 +1,4 @@
+import {inquiryEmail} from '../../lib/inquiry-email';
 import {NextResponse} from 'next/server';
 export const runtime='nodejs';
 const reply=(error:string,status:number)=>NextResponse.json({error},{status});
@@ -21,9 +22,9 @@ export async function POST(req:Request){
  const outcome=await saved.json();if(outcome==='duplicate')return NextResponse.json({ok:true},{status:200});if(outcome==='limited')return reply('Too many inquiries. Please try again later.',429);if(outcome!=='accepted')return reply('Unable to save inquiry',503);
  const resend=process.env.RESEND_API_KEY,from=process.env.EMAIL_FROM,inbox=process.env.INQUIRY_NOTIFICATION_EMAIL;
  if(resend&&from&&inbox){
- const send=async(to:string,subject:string,text:string)=>{try{const r=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:'Bearer '+resend,'Content-Type':'application/json'},body:JSON.stringify({from,to:[to],subject,text,reply_to:'hello@hintfarms.com'}),signal:AbortSignal.timeout(10000)});if(!r.ok){const e=await r.json().catch(()=>({}));console.error('inquiry_email_failed',{status:r.status,code:typeof e.name==='string'&&/^[a-z_]+$/.test(e.name)?e.name:'unknown'});return 'failed'}return 'sent'}catch{console.error('inquiry_email_transport_failed');return 'failed'}};
- const notification_status=await send(inbox,'Hinton Farms inquiry ('+environment+')',category+'\n'+name+'\n'+email+'\n'+message);
- const confirmation_status=environment==='production'?await send(email,'Thank you for contacting Hinton Farms','We received your inquiry. This is not a reservation.'): 'pending';
+ const send=async(to:string,admin:boolean)=>{try{const {subject,text,html,replyTo}=await inquiryEmail({id,name,email,message,category,environment},admin);const r=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:'Bearer '+resend,'Content-Type':'application/json'},body:JSON.stringify({from,to:[to],subject,text,html,reply_to:replyTo}),signal:AbortSignal.timeout(10000)});if(!r.ok){const e=await r.json().catch(()=>({}));console.error('inquiry_email_failed',{status:r.status,code:typeof e.name==='string'&&/^[a-z_]+$/.test(e.name)?e.name:'unknown'});return 'failed'}return 'sent'}catch{console.error('inquiry_email_transport_failed');return 'failed'}};
+ const notification_status=await send(inbox,true);
+ const confirmation_status=environment==='production'?await send(email,false): 'pending';
  await fetch(db+'?id=eq.'+id,{method:'PATCH',headers,body:JSON.stringify({notification_status,confirmation_status}),signal:AbortSignal.timeout(10000)}).catch(()=>null);
  }
  return NextResponse.json({ok:true},{status:201});
