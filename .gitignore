@@ -4,3 +4,13 @@ node_modules/
 !.env.example
 .vercel/
 *.tsbuildinfo
+
+# Python Gemini image batch: never commit photos, outputs or credentials
+.venv/
+__pycache__/
+*.py[cod]
+scripts/image_generation/output/
+scripts/image_generation/source-cache/
+scripts/image_generation/.token.json
+scripts/image_generation/oauth-client.json
+scripts/image_generation/*.credentials.json
