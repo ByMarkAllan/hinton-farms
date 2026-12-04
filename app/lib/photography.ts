@@ -1,7 +1,7 @@
 export const heroes:Record<string,string>={
   "": "hinton-farms-pasture",
   "about": "rancher-portrait",
-  "our-history": "historic-farmhouse",
+  "our-history": "farm-1PwnlABALVsRlUowFprfe8vJT-QDTmSe6",
   "our-ranch": "hinton-farms-cattle",
   "restoration": "farm-1R8Nur55UdmYFAm4bp2aV5sgcBbk6UtdP",
   "stay": "farm-10EhOitqUTk79A6EQSP4KnDkygtJXS4Df",
@@ -24,4 +24,4 @@ export const heroes:Record<string,string>={
   "service-areas/northeast-texas": "farm-1Y8Fh_pF6cBESXAbhKrLEoEV7m4fLIN1f",
   "service-areas/texarkana": "farm-1yJMhFqnppCz97oFXlfOLoPQk-7huYNsg"
 };
-export const sections:Record<string,Record<number,string>>={"":{"1":"farm-1PwnlABALVsRlUowFprfe8vJT-QDTmSe6","2":"farm-1PCg1SaoxHLhssaXWJapVRiUZGuDJ5uuc","3":"farm-1qsy-3lNOWhT8gCJ3NYlmPimYkYge-9xE"},"our-ranch":{"0":"farm-1ZvpYC1tA-eICwxIgv9zvaYnRwzLeRGvK"},"education":{"1":"farm-1IeFYeKWIyJz4ItHQ-Z8cEMd5gzL8F_gO"},"experiences":{"1":"farm-1A_OZk6UbfL1o6PHRLNYWolFXzpez7gJ3"}};
+export const sections:Record<string,Record<number,string>>={"":{"1":"historic-farmhouse","2":"farm-1PCg1SaoxHLhssaXWJapVRiUZGuDJ5uuc","3":"farm-1qsy-3lNOWhT8gCJ3NYlmPimYkYge-9xE"},"our-ranch":{"0":"farm-1ZvpYC1tA-eICwxIgv9zvaYnRwzLeRGvK"},"education":{"1":"farm-1IeFYeKWIyJz4ItHQ-Z8cEMd5gzL8F_gO"},"experiences":{"1":"farm-1A_OZk6UbfL1o6PHRLNYWolFXzpez7gJ3"}};
