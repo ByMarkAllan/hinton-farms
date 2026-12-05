@@ -310,5 +310,261 @@ export const gallery:{src:string;alt:string;width:number;height:number;caption:s
     "width": 1018,
     "height": 1800,
     "category": "Cattle"
+  },
+  {
+    "src": "/images/farm/farm-1hUO6Q0D22LpgA9AbKgLnl0c_hOgojLZO.webp",
+    "alt": "Hinton Farms photograph 5572",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1800,
+    "height": 1350,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1Ang5N9FAbN27jXYrC36WXufNARmPNeFl.webp",
+    "alt": "Hinton Farms photograph 5570",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1350,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1Si-MD1IK_WYPB1urqAedNbd854mZtk8p.webp",
+    "alt": "Hinton Farms photograph 5573",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1350,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1TGS0gErFLhodEBwH-X0m4Dh73NCI5EOG.webp",
+    "alt": "Hinton Farms photograph 8960",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1350,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1Lu62Bi1bNAvtb7Xtleo1rUn2m0GY-Eek.webp",
+    "alt": "Hinton Farms photograph 0039",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1350,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1tmIiAGnNadgapDiP-3yNKNZwM4zrYGCt.webp",
+    "alt": "Hinton Farms photograph 4588",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1800,
+    "height": 1350,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1qhSlNAPyeATMjFxjIvaJu0beSnp-_QsH.webp",
+    "alt": "Hinton Farms photograph 7548",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1800,
+    "height": 1350,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1oPneR8lfoDqCgR7-hyoar_V95ZODReJV.webp",
+    "alt": "Hinton Farms photograph 7498",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1800,
+    "height": 1350,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1QSnGS40SS9TEbeHDCH4bMuHwGg9uUCY3.webp",
+    "alt": "Hinton Farms photograph 7498",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1800,
+    "height": 1350,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1YAXj8tsXK1llD4_y_wL5pMqyTIctMhGF.webp",
+    "alt": "Hinton Farms photograph 0072",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1800,
+    "height": 1012,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1diT4adsn_tMPCJkgZNwPJ--kamSebOLp.webp",
+    "alt": "Hinton Farms photograph 7618",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1800,
+    "height": 1350,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-19Sxe0ip7B0k3wUwa0G6nG8cdpdJb0Imu.webp",
+    "alt": "Hinton Farms photograph 5530",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1350,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1YqNPtuilJX5apiZM5h3_MxLUVXcf6ZGn.webp",
+    "alt": "Hinton Farms photograph 9405",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1800,
+    "height": 1350,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1wGHsfbJe6oJVRgqSRbmjyhNkrSURZPwM.webp",
+    "alt": "Hinton Farms photograph 2816",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1350,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1mWTQvPscq5gnY9OBez0ychZt5fFKYjyu.webp",
+    "alt": "Hinton Farms photograph 7864",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1014,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1nz4_HiHm5vY2TBFGAJsBwako1M33euhR.webp",
+    "alt": "Hinton Farms photograph 2815",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1350,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-10Us5dKHIodMVszJf2WDD2Cw6Um_X6Lzd.webp",
+    "alt": "Hinton Farms photograph 2828",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1350,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1QRSro95OfcA2kqd1ef-UWkdIXegpitkJ.webp",
+    "alt": "Hinton Farms photograph 4012",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1800,
+    "height": 1350,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1rbc6pkBVfotjSAqp8AnevbM8yaU3DE5u.webp",
+    "alt": "Hinton Farms photograph 2818",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1350,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-19gP1BHzLe3S23e-Fp4YGHA4vPY_chO0V.webp",
+    "alt": "Hinton Farms photograph 2478",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1350,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1jG9beID3A1n8MFVlR_uVSBb3yGLR7kQL.webp",
+    "alt": "Hinton Farms photograph 2817",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1350,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1dqs-qhRO73l_uqj4nuC7KYPoTc5TY_P9.webp",
+    "alt": "Hinton Farms photograph 4076",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1012,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1pi6IqLyo78gkVgHeqdfguMSW7M7p7Kk1.webp",
+    "alt": "Hinton Farms photograph 2157",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1004,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1CM3aNotOmhQDvgC5Rili8aM-aUg4Zpuf.webp",
+    "alt": "Hinton Farms photograph 2154",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 999,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1hZrX0pEJ6MAD5Kxca4eExCH7IC6XcpP4.webp",
+    "alt": "Hinton Farms photograph 2151",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 998,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-10RBGzSsC1LI2IuS-IuzsZDYyFlFhFSvs.webp",
+    "alt": "Hinton Farms photograph 2156",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 998,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-18ZCElb9zA65SxUpX_YMizDFDKEonb5Il.webp",
+    "alt": "Hinton Farms photograph 2158",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 998,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1f2CwIVprbzxd1P-P4r8OyFfowt6ZMpo8.webp",
+    "alt": "Hinton Farms photograph 2153",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 993,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1QY-XLpNrrB2aa3hjBEMNiEHMSDAp2OxM.webp",
+    "alt": "Hinton Farms photograph 2152",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 998,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1Fnhr4yfSwNoTr674WJXKvm13hcQxWbAH.webp",
+    "alt": "Hinton Farms photograph 2150",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1026,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1INp3feypzJrmmrUo_y1408kHK9TIKu1a.webp",
+    "alt": "Hinton Farms photograph 2149",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 1011,
+    "height": 1800,
+    "category": "New photos"
+  },
+  {
+    "src": "/images/farm/farm-1Y5YYnK0vYxy5d1xzd0MCrFkezW4-KOC6.webp",
+    "alt": "Hinton Farms photograph 6332",
+    "caption": "From the Hinton Farms photo collection",
+    "width": 960,
+    "height": 1280,
+    "category": "New photos"
   }
 ];
