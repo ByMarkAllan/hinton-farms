@@ -27,7 +27,7 @@ for row in rows:
         im.save(root/('public'+src),'WEBP',quality=86,method=6)
         gallery.append(dict(src=src,alt='Hinton Farms photograph '+row['name'].split('_')[1],caption='From the Hinton Farms photo collection',width=im.width,height=im.height,category='New photos'))
         print(row['name'],im.size,flush=True)
-assert len(gallery)==71
+assert len(gallery)==70
 tmp=path.with_suffix('.tmp')
 tmp.write_text(prefix+'[]='+json.dumps(gallery,ensure_ascii=False,indent=2)+';\n')
 tmp.replace(path)
