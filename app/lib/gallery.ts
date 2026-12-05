@@ -376,14 +376,6 @@ export const gallery:{src:string;alt:string;width:number;height:number;caption:s
     "category": "New photos"
   },
   {
-    "src": "/images/farm/farm-1QSnGS40SS9TEbeHDCH4bMuHwGg9uUCY3.webp",
-    "alt": "Hinton Farms photograph 7498",
-    "caption": "From the Hinton Farms photo collection",
-    "width": 1800,
-    "height": 1350,
-    "category": "New photos"
-  },
-  {
     "src": "/images/farm/farm-1YAXj8tsXK1llD4_y_wL5pMqyTIctMhGF.webp",
     "alt": "Hinton Farms photograph 0072",
     "caption": "From the Hinton Farms photo collection",
